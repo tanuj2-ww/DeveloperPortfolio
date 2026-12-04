@@ -1,0 +1,21 @@
+======================================
+System Information Report
+Name: Tanuj Maan
+Roll No: 2601660031
+Date: Fri Dec  4 09:31:05 AM EST 2026
+======================================
+CPU Model:
+Intel(R) Core(TM) i3-7100U CPU @ 2.40GHz
+CPU Cores:
+4
+Memory:
+Total: 1.9Gi
+Used: 1.4Gi
+Top 3 Processes by CPU Usage:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+kali       10479  100  0.2   9560  4452 pts/0    R+   09:31   0:00 ps aux --sort=-%cpu
+kali        2499 28.3 17.5 11908168 348280 ?     Sl   09:18   3:41 /usr/lib/firefox-esr/firefox-esr
+kali        3849 25.3 22.8 7467136 452472 ?      Sl   09:19   2:57 /usr/lib/firefox-esr/firefox-esr -contentproc -isForBrowser -prefsHandle 0:40417 -prefMapHandle 1:271810 -jsInitHandle 2:242716 -parentBuildID 20260514160037 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {8d894077-61d7-4cb2-a541-be560a683e45} -parentPid 2499 -crashReporter 6 -crashHelper 7 -greomni /usr/lib/firefox-esr/omni.ja -appomni /usr/lib/firefox-esr/browser/omni.ja -appDir /usr/lib/firefox-esr/browser 13 tab
+======================================
+Report generated successfully.
+======================================
