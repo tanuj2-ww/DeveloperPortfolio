@@ -20,3 +20,8 @@ My resume, learning roadmap, and portfolio website.
 
 - GitHub: https://github.com/tanuj2-ww
 - LinkedIn: https://www.linkedin.com/in/tanuj-maan-549804430
+
+## Live Portfolio
+
+Visit my portfolio website:
+https://tanuj2-ww.github.io/DeveloperPortfolio/
